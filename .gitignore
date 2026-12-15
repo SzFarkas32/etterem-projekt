@@ -24,3 +24,4 @@ dist-ssr
 *.sw?
 
 backend/users.json
+backend/bookings.json
